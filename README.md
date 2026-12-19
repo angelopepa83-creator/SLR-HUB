@@ -78,3 +78,4 @@ createButton("CLOSE GUI", 265, function()
 end)
 
 print("SLR HUB loaded successfully!")
+slrscript.lua
